@@ -33,7 +33,7 @@ sys-locale = "0.3"
 
 [target.'cfg(target_os = "macos")'.dependencies]
 craft-window = { workspace = true }
-muda = { version = "0.21", default-features = false }
+muda = { version = "0.22", default-features = false }
 objc2-app-kit = { version = "0.3", default-features = false, features = ["std", "NSWorkspace", "NSAccessibility"] }
 
 [target.'cfg(target_os = "windows")'.dependencies]
